@@ -2,7 +2,7 @@
 
 This repository contains the code, parameter files and result tables that accompany the manuscript
 
-> Alakbarov, A., Bayburt, S., Büyükdemircioğlu, M., Hofmann, P., Büyüksalih, G., [Cem SURNAME] (2026). *Zero-Shot Building Outline Extraction with SAM 3 from Off-Nadir WorldView-2 Imagery: Tiling, Post-Processing Trade-Offs and Displacement-Aware Evaluation on Büyükada Island, Istanbul.* Manuscript submitted for publication.
+> Alakbarov, A., Bayburt, S., Büyükdemircioğlu, M., Hofmann, P., Büyüksalih, G., Gazioğlu, C. (2026). *Zero-Shot Building Outline Extraction with SAM 3 from Off-Nadir WorldView-2 Imagery: Tiling, Post-Processing Trade-Offs and Displacement-Aware Evaluation on Büyükada Island, Istanbul.* Manuscript submitted for publication.
 
 The workflow applies the text-prompted Segment Anything Model 3 (SAM 3) without fine-tuning to a pan-sharpened WorldView-2 scene (0.5 m, 29.5° off-nadir) and evaluates every processing stage against municipal reference footprints on a common 1 m grid.
 

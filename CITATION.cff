@@ -18,7 +18,8 @@ authors:
     orcid: "https://orcid.org/0009-0003-2663-305X"
   - family-names: "Bayburt"
     given-names: "Serdar"
-    # affiliation and orcid to be added
+    affiliation: "Institute of Marine Sciences and Management, Istanbul University"
+    orcid: "https://orcid.org/0000-0001-6152-2900"
   - family-names: "Büyükdemircioğlu"
     given-names: "Mehmet"
     affiliation: "3D Optical Metrology (3DOM) Unit, Bruno Kessler Foundation (FBK)"
@@ -30,7 +31,8 @@ authors:
   - family-names: "Büyüksalih"
     given-names: "Gürcan"
     affiliation: "Institute of Marine Sciences and Management, Istanbul University"
-    # orcid: "https://orcid.org/0000-0000-0000-0000"
-  - family-names: "SURNAME"
+    orcid: "https://orcid.org/0000-0002-7127-4602"
+  - family-names: "Gazioğlu"
     given-names: "Cem"
-    # affiliation and orcid to be added
+    affiliation: "Institute of Marine Sciences and Management, Istanbul University"
+    orcid: "https://orcid.org/0000-0002-2083-4008"
