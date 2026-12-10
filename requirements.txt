@@ -1,0 +1,17 @@
+# Versions of the published run (see environment/pip_freeze.txt for the full list).
+# Install PyTorch with CUDA support first (https://pytorch.org), e.g. torch 2.11.0 + CUDA 12.8.
+torch==2.11.0
+torchvision==0.26.0
+segment-geospatial==1.6.0
+sam3==0.1.4
+huggingface_hub==1.33.0
+buildingregulariser==0.2.4
+geopandas==1.1.3
+shapely==2.1.2
+rasterio==1.5.0
+pyogrio==0.12.1
+numpy==2.3.5
+pandas==3.0.1
+scipy==1.17.1
+opencv-python==5.1.0.95
+matplotlib==3.10.8

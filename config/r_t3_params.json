@@ -1,0 +1,28 @@
+{
+  "input": "stage4_shadow_filtered.gpkg",
+  "output": "r_t3.gpkg",
+  "params": {
+    "parallel_threshold": 1.0,
+    "simplify": true,
+    "simplify_tolerance": 3.0,
+    "allow_45_degree": false,
+    "diagonal_threshold_reduction": 15.0,
+    "allow_circles": false,
+    "circle_threshold": 0.9,
+    "neighbor_alignment": false,
+    "include_metadata": true,
+    "num_cores": 0
+  },
+  "seconds": 3.3,
+  "stats": {
+    "n_in": 2311,
+    "n_after_explode": 2428,
+    "n_regularized": 2428,
+    "n_out": 2304,
+    "min_area": 15.0,
+    "vertices_median_before": 66.0,
+    "vertices_median_after": 6.0,
+    "area_total_before": 481584.8,
+    "area_total_after": 418898.0
+  }
+}

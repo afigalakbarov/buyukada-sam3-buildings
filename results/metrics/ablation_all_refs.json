@@ -1,0 +1,902 @@
+{
+ "S2 macro 1008px": {
+  "file": "stage2_macro_merged.gpkg",
+  "n": 716,
+  "area_m2": 194229.5,
+  "median_vertices": 78.0,
+  "ibb_bina_2922": {
+   "n_pred": 716,
+   "n_ref": 2922,
+   "grid": {
+    "cell": 1.0,
+    "origin": [
+     678003.85,
+     4527086.191
+    ],
+    "size": [
+     2247,
+     3752
+    ]
+   },
+   "pixel": {
+    "TP": 97489,
+    "FP": 96725,
+    "FN": 302935,
+    "precision": 0.502,
+    "recall": 0.2435,
+    "f1": 0.3279,
+    "iou": 0.1961
+   },
+   "boundary": {
+    "tol_1px": {
+     "boundary_precision": 0.2901,
+     "boundary_recall": 0.1112,
+     "BF": 0.1608
+    },
+    "tol_2px": {
+     "boundary_precision": 0.4568,
+     "boundary_recall": 0.1774,
+     "BF": 0.2555
+    },
+    "tol_3px": {
+     "boundary_precision": 0.6035,
+     "boundary_recall": 0.235,
+     "BF": 0.3383
+    },
+    "tol_5px": {
+     "boundary_precision": 0.7545,
+     "boundary_recall": 0.3029,
+     "BF": 0.4323
+    }
+   },
+   "object": {
+    "iou_ge_0.5": {
+     "TP": 292,
+     "FP": 424,
+     "FN": 2630,
+     "precision": 0.4078,
+     "recall": 0.0999,
+     "f1": 0.1605
+    },
+    "iou_ge_0.3": {
+     "TP": 487,
+     "FP": 229,
+     "FN": 2435,
+     "precision": 0.6802,
+     "recall": 0.1667,
+     "f1": 0.2677
+    },
+    "merged_predictions": 94,
+    "split_references": 32,
+    "centroid_le_2.5m": {
+     "TP": 203,
+     "FP": 513,
+     "FN": 2719,
+     "precision": 0.2835,
+     "recall": 0.0695
+    }
+   }
+  },
+  "ibb_yapi2017_3182": {
+   "n_pred": 716,
+   "n_ref": 3182,
+   "grid": {
+    "cell": 1.0,
+    "origin": [
+     677671.85,
+     4527087.191
+    ],
+    "size": [
+     2566,
+     3649
+    ]
+   },
+   "pixel": {
+    "TP": 104526,
+    "FP": 89688,
+    "FN": 331186,
+    "precision": 0.5382,
+    "recall": 0.2399,
+    "f1": 0.3319,
+    "iou": 0.1989
+   },
+   "boundary": {
+    "tol_1px": {
+     "boundary_precision": 0.3025,
+     "boundary_recall": 0.109,
+     "BF": 0.1602
+    },
+    "tol_2px": {
+     "boundary_precision": 0.4795,
+     "boundary_recall": 0.1753,
+     "BF": 0.2567
+    },
+    "tol_3px": {
+     "boundary_precision": 0.6383,
+     "boundary_recall": 0.2342,
+     "BF": 0.3426
+    },
+    "tol_5px": {
+     "boundary_precision": 0.8035,
+     "boundary_recall": 0.3035,
+     "BF": 0.4406
+    }
+   },
+   "object": {
+    "iou_ge_0.5": {
+     "TP": 291,
+     "FP": 425,
+     "FN": 2891,
+     "precision": 0.4064,
+     "recall": 0.0915,
+     "f1": 0.1493
+    },
+    "iou_ge_0.3": {
+     "TP": 514,
+     "FP": 202,
+     "FN": 2668,
+     "precision": 0.7179,
+     "recall": 0.1615,
+     "f1": 0.2637
+    },
+    "merged_predictions": 109,
+    "split_references": 35,
+    "centroid_le_2.5m": {
+     "TP": 193,
+     "FP": 523,
+     "FN": 2989,
+     "precision": 0.2696,
+     "recall": 0.0607
+    }
+   }
+  },
+  "binalar_2463": {
+   "n_pred": 716,
+   "n_ref": 2463,
+   "grid": {
+    "cell": 1.0,
+    "origin": [
+     678026.85,
+     4527132.191
+    ],
+    "size": [
+     2210,
+     3616
+    ]
+   },
+   "pixel": {
+    "TP": 125183,
+    "FP": 69031,
+    "FN": 212057,
+    "precision": 0.6446,
+    "recall": 0.3712,
+    "f1": 0.4711,
+    "iou": 0.3081
+   },
+   "boundary": {
+    "tol_1px": {
+     "boundary_precision": 0.5116,
+     "boundary_recall": 0.2035,
+     "BF": 0.2911
+    },
+    "tol_2px": {
+     "boundary_precision": 0.7277,
+     "boundary_recall": 0.285,
+     "BF": 0.4095
+    },
+    "tol_3px": {
+     "boundary_precision": 0.8332,
+     "boundary_recall": 0.3241,
+     "BF": 0.4667
+    },
+    "tol_5px": {
+     "boundary_precision": 0.9016,
+     "boundary_recall": 0.353,
+     "BF": 0.5074
+    }
+   },
+   "object": {
+    "iou_ge_0.5": {
+     "TP": 547,
+     "FP": 169,
+     "FN": 1916,
+     "precision": 0.764,
+     "recall": 0.2221,
+     "f1": 0.3441
+    },
+    "iou_ge_0.3": {
+     "TP": 650,
+     "FP": 66,
+     "FN": 1813,
+     "precision": 0.9078,
+     "recall": 0.2639,
+     "f1": 0.4089
+    },
+    "merged_predictions": 62,
+    "split_references": 0,
+    "centroid_le_2.5m": {
+     "TP": 0,
+     "FP": 716,
+     "FN": 2463,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   }
+  }
+ },
+ "S3 macro+micro": {
+  "file": "stage3_merged.gpkg",
+  "n": 2415,
+  "area_m2": 501272.5,
+  "median_vertices": 68.0,
+  "ibb_bina_2922": {
+   "n_pred": 2415,
+   "n_ref": 2922,
+   "grid": {
+    "cell": 1.0,
+    "origin": [
+     678003.85,
+     4527086.191
+    ],
+    "size": [
+     2255,
+     3752
+    ]
+   },
+   "pixel": {
+    "TP": 259632,
+    "FP": 240951,
+    "FN": 140792,
+    "precision": 0.5187,
+    "recall": 0.6484,
+    "f1": 0.5763,
+    "iou": 0.4048
+   },
+   "boundary": {
+    "tol_1px": {
+     "boundary_precision": 0.3173,
+     "boundary_recall": 0.348,
+     "BF": 0.3319
+    },
+    "tol_2px": {
+     "boundary_precision": 0.4967,
+     "boundary_recall": 0.5419,
+     "BF": 0.5183
+    },
+    "tol_3px": {
+     "boundary_precision": 0.6449,
+     "boundary_recall": 0.6983,
+     "BF": 0.6705
+    },
+    "tol_5px": {
+     "boundary_precision": 0.7851,
+     "boundary_recall": 0.8467,
+     "BF": 0.8148
+    }
+   },
+   "object": {
+    "iou_ge_0.5": {
+     "TP": 796,
+     "FP": 1619,
+     "FN": 2126,
+     "precision": 0.3296,
+     "recall": 0.2724,
+     "f1": 0.2983
+    },
+    "iou_ge_0.3": {
+     "TP": 1583,
+     "FP": 832,
+     "FN": 1339,
+     "precision": 0.6555,
+     "recall": 0.5418,
+     "f1": 0.5932
+    },
+    "merged_predictions": 555,
+    "split_references": 347,
+    "centroid_le_2.5m": {
+     "TP": 693,
+     "FP": 1722,
+     "FN": 2229,
+     "precision": 0.287,
+     "recall": 0.2372
+    }
+   }
+  },
+  "ibb_yapi2017_3182": {
+   "n_pred": 2415,
+   "n_ref": 3182,
+   "grid": {
+    "cell": 1.0,
+    "origin": [
+     677671.85,
+     4527087.191
+    ],
+    "size": [
+     2587,
+     3649
+    ]
+   },
+   "pixel": {
+    "TP": 273474,
+    "FP": 227109,
+    "FN": 162238,
+    "precision": 0.5463,
+    "recall": 0.6276,
+    "f1": 0.5842,
+    "iou": 0.4126
+   },
+   "boundary": {
+    "tol_1px": {
+     "boundary_precision": 0.3195,
+     "boundary_recall": 0.3288,
+     "BF": 0.3241
+    },
+    "tol_2px": {
+     "boundary_precision": 0.5052,
+     "boundary_recall": 0.5181,
+     "BF": 0.5116
+    },
+    "tol_3px": {
+     "boundary_precision": 0.6634,
+     "boundary_recall": 0.6756,
+     "BF": 0.6695
+    },
+    "tol_5px": {
+     "boundary_precision": 0.8142,
+     "boundary_recall": 0.8248,
+     "BF": 0.8195
+    }
+   },
+   "object": {
+    "iou_ge_0.5": {
+     "TP": 789,
+     "FP": 1626,
+     "FN": 2393,
+     "precision": 0.3267,
+     "recall": 0.248,
+     "f1": 0.2819
+    },
+    "iou_ge_0.3": {
+     "TP": 1645,
+     "FP": 770,
+     "FN": 1537,
+     "precision": 0.6812,
+     "recall": 0.517,
+     "f1": 0.5878
+    },
+    "merged_predictions": 596,
+    "split_references": 356,
+    "centroid_le_2.5m": {
+     "TP": 681,
+     "FP": 1734,
+     "FN": 2501,
+     "precision": 0.282,
+     "recall": 0.214
+    }
+   }
+  },
+  "binalar_2463": {
+   "n_pred": 2415,
+   "n_ref": 2463,
+   "grid": {
+    "cell": 1.0,
+    "origin": [
+     678026.85,
+     4527132.191
+    ],
+    "size": [
+     2232,
+     3616
+    ]
+   },
+   "pixel": {
+    "TP": 292959,
+    "FP": 207624,
+    "FN": 44281,
+    "precision": 0.5852,
+    "recall": 0.8687,
+    "f1": 0.6993,
+    "iou": 0.5377
+   },
+   "boundary": {
+    "tol_1px": {
+     "boundary_precision": 0.5423,
+     "boundary_recall": 0.6267,
+     "BF": 0.5815
+    },
+    "tol_2px": {
+     "boundary_precision": 0.6797,
+     "boundary_recall": 0.7765,
+     "BF": 0.7249
+    },
+    "tol_3px": {
+     "boundary_precision": 0.7475,
+     "boundary_recall": 0.8472,
+     "BF": 0.7942
+    },
+    "tol_5px": {
+     "boundary_precision": 0.8127,
+     "boundary_recall": 0.9055,
+     "BF": 0.8566
+    }
+   },
+   "object": {
+    "iou_ge_0.5": {
+     "TP": 1466,
+     "FP": 949,
+     "FN": 997,
+     "precision": 0.607,
+     "recall": 0.5952,
+     "f1": 0.6011
+    },
+    "iou_ge_0.3": {
+     "TP": 1802,
+     "FP": 613,
+     "FN": 661,
+     "precision": 0.7462,
+     "recall": 0.7316,
+     "f1": 0.7388
+    },
+    "merged_predictions": 254,
+    "split_references": 86,
+    "centroid_le_2.5m": {
+     "TP": 0,
+     "FP": 2415,
+     "FN": 2463,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   }
+  }
+ },
+ "S4 + shadow filter": {
+  "file": "stage4_shadow_filtered.gpkg",
+  "n": 2311,
+  "area_m2": 481584.8,
+  "median_vertices": 68.0,
+  "ibb_bina_2922": {
+   "n_pred": 2311,
+   "n_ref": 2922,
+   "grid": {
+    "cell": 1.0,
+    "origin": [
+     678003.85,
+     4527086.191
+    ],
+    "size": [
+     2255,
+     3752
+    ]
+   },
+   "pixel": {
+    "TP": 250314,
+    "FP": 230681,
+    "FN": 150110,
+    "precision": 0.5204,
+    "recall": 0.6251,
+    "f1": 0.568,
+    "iou": 0.3966
+   },
+   "boundary": {
+    "tol_1px": {
+     "boundary_precision": 0.3177,
+     "boundary_recall": 0.3361,
+     "BF": 0.3267
+    },
+    "tol_2px": {
+     "boundary_precision": 0.498,
+     "boundary_recall": 0.525,
+     "BF": 0.5111
+    },
+    "tol_3px": {
+     "boundary_precision": 0.647,
+     "boundary_recall": 0.6783,
+     "BF": 0.6623
+    },
+    "tol_5px": {
+     "boundary_precision": 0.7866,
+     "boundary_recall": 0.8263,
+     "BF": 0.806
+    }
+   },
+   "object": {
+    "iou_ge_0.5": {
+     "TP": 769,
+     "FP": 1542,
+     "FN": 2153,
+     "precision": 0.3328,
+     "recall": 0.2632,
+     "f1": 0.2939
+    },
+    "iou_ge_0.3": {
+     "TP": 1530,
+     "FP": 781,
+     "FN": 1392,
+     "precision": 0.6621,
+     "recall": 0.5236,
+     "f1": 0.5848
+    },
+    "merged_predictions": 539,
+    "split_references": 313,
+    "centroid_le_2.5m": {
+     "TP": 663,
+     "FP": 1648,
+     "FN": 2259,
+     "precision": 0.2869,
+     "recall": 0.2269
+    }
+   }
+  },
+  "ibb_yapi2017_3182": {
+   "n_pred": 2311,
+   "n_ref": 3182,
+   "grid": {
+    "cell": 1.0,
+    "origin": [
+     677671.85,
+     4527087.191
+    ],
+    "size": [
+     2587,
+     3649
+    ]
+   },
+   "pixel": {
+    "TP": 263755,
+    "FP": 217240,
+    "FN": 171957,
+    "precision": 0.5484,
+    "recall": 0.6053,
+    "f1": 0.5754,
+    "iou": 0.4039
+   },
+   "boundary": {
+    "tol_1px": {
+     "boundary_precision": 0.3195,
+     "boundary_recall": 0.3171,
+     "BF": 0.3183
+    },
+    "tol_2px": {
+     "boundary_precision": 0.5058,
+     "boundary_recall": 0.5015,
+     "BF": 0.5036
+    },
+    "tol_3px": {
+     "boundary_precision": 0.665,
+     "boundary_recall": 0.6559,
+     "BF": 0.6604
+    },
+    "tol_5px": {
+     "boundary_precision": 0.8151,
+     "boundary_recall": 0.805,
+     "BF": 0.81
+    }
+   },
+   "object": {
+    "iou_ge_0.5": {
+     "TP": 760,
+     "FP": 1551,
+     "FN": 2422,
+     "precision": 0.3289,
+     "recall": 0.2388,
+     "f1": 0.2767
+    },
+    "iou_ge_0.3": {
+     "TP": 1587,
+     "FP": 724,
+     "FN": 1595,
+     "precision": 0.6867,
+     "recall": 0.4987,
+     "f1": 0.5778
+    },
+    "merged_predictions": 578,
+    "split_references": 319,
+    "centroid_le_2.5m": {
+     "TP": 648,
+     "FP": 1663,
+     "FN": 2534,
+     "precision": 0.2804,
+     "recall": 0.2036
+    }
+   }
+  },
+  "binalar_2463": {
+   "n_pred": 2311,
+   "n_ref": 2463,
+   "grid": {
+    "cell": 1.0,
+    "origin": [
+     678026.85,
+     4527132.191
+    ],
+    "size": [
+     2232,
+     3616
+    ]
+   },
+   "pixel": {
+    "TP": 285294,
+    "FP": 195701,
+    "FN": 51946,
+    "precision": 0.5931,
+    "recall": 0.846,
+    "f1": 0.6973,
+    "iou": 0.5353
+   },
+   "boundary": {
+    "tol_1px": {
+     "boundary_precision": 0.5507,
+     "boundary_recall": 0.6141,
+     "BF": 0.5807
+    },
+    "tol_2px": {
+     "boundary_precision": 0.6886,
+     "boundary_recall": 0.76,
+     "BF": 0.7226
+    },
+    "tol_3px": {
+     "boundary_precision": 0.7555,
+     "boundary_recall": 0.8289,
+     "BF": 0.7905
+    },
+    "tol_5px": {
+     "boundary_precision": 0.8187,
+     "boundary_recall": 0.8883,
+     "BF": 0.8521
+    }
+   },
+   "object": {
+    "iou_ge_0.5": {
+     "TP": 1429,
+     "FP": 882,
+     "FN": 1034,
+     "precision": 0.6183,
+     "recall": 0.5802,
+     "f1": 0.5987
+    },
+    "iou_ge_0.3": {
+     "TP": 1756,
+     "FP": 555,
+     "FN": 707,
+     "precision": 0.7598,
+     "recall": 0.713,
+     "f1": 0.7357
+    },
+    "merged_predictions": 252,
+    "split_references": 79,
+    "centroid_le_2.5m": {
+     "TP": 0,
+     "FP": 2311,
+     "FN": 2463,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   }
+  }
+ },
+ "S5 + regularization": {
+  "file": "stage5_regularized.gpkg",
+  "n": 2308,
+  "area_m2": 444012.5,
+  "median_vertices": 10.0,
+  "ibb_bina_2922": {
+   "n_pred": 2308,
+   "n_ref": 2922,
+   "grid": {
+    "cell": 1.0,
+    "origin": [
+     678003.85,
+     4527086.191
+    ],
+    "size": [
+     2257,
+     3752
+    ]
+   },
+   "pixel": {
+    "TP": 234337,
+    "FP": 208501,
+    "FN": 166087,
+    "precision": 0.5292,
+    "recall": 0.5852,
+    "f1": 0.5558,
+    "iou": 0.3848
+   },
+   "boundary": {
+    "tol_1px": {
+     "boundary_precision": 0.3275,
+     "boundary_recall": 0.3676,
+     "BF": 0.3464
+    },
+    "tol_2px": {
+     "boundary_precision": 0.5019,
+     "boundary_recall": 0.5512,
+     "BF": 0.5254
+    },
+    "tol_3px": {
+     "boundary_precision": 0.6443,
+     "boundary_recall": 0.6953,
+     "BF": 0.6688
+    },
+    "tol_5px": {
+     "boundary_precision": 0.7829,
+     "boundary_recall": 0.8274,
+     "BF": 0.8045
+    }
+   },
+   "object": {
+    "iou_ge_0.5": {
+     "TP": 690,
+     "FP": 1618,
+     "FN": 2232,
+     "precision": 0.299,
+     "recall": 0.2361,
+     "f1": 0.2639
+    },
+    "iou_ge_0.3": {
+     "TP": 1494,
+     "FP": 814,
+     "FN": 1428,
+     "precision": 0.6473,
+     "recall": 0.5113,
+     "f1": 0.5713
+    },
+    "merged_predictions": 514,
+    "split_references": 287,
+    "centroid_le_2.5m": {
+     "TP": 601,
+     "FP": 1707,
+     "FN": 2321,
+     "precision": 0.2604,
+     "recall": 0.2057
+    }
+   }
+  },
+  "ibb_yapi2017_3182": {
+   "n_pred": 2308,
+   "n_ref": 3182,
+   "grid": {
+    "cell": 1.0,
+    "origin": [
+     677671.85,
+     4527087.191
+    ],
+    "size": [
+     2589,
+     3649
+    ]
+   },
+   "pixel": {
+    "TP": 247517,
+    "FP": 195321,
+    "FN": 188195,
+    "precision": 0.5589,
+    "recall": 0.5681,
+    "f1": 0.5635,
+    "iou": 0.3922
+   },
+   "boundary": {
+    "tol_1px": {
+     "boundary_precision": 0.3298,
+     "boundary_recall": 0.348,
+     "BF": 0.3387
+    },
+    "tol_2px": {
+     "boundary_precision": 0.5131,
+     "boundary_recall": 0.529,
+     "BF": 0.521
+    },
+    "tol_3px": {
+     "boundary_precision": 0.6647,
+     "boundary_recall": 0.6732,
+     "BF": 0.6689
+    },
+    "tol_5px": {
+     "boundary_precision": 0.8128,
+     "boundary_recall": 0.8058,
+     "BF": 0.8093
+    }
+   },
+   "object": {
+    "iou_ge_0.5": {
+     "TP": 703,
+     "FP": 1605,
+     "FN": 2479,
+     "precision": 0.3046,
+     "recall": 0.2209,
+     "f1": 0.2561
+    },
+    "iou_ge_0.3": {
+     "TP": 1555,
+     "FP": 753,
+     "FN": 1627,
+     "precision": 0.6737,
+     "recall": 0.4887,
+     "f1": 0.5665
+    },
+    "merged_predictions": 547,
+    "split_references": 299,
+    "centroid_le_2.5m": {
+     "TP": 585,
+     "FP": 1723,
+     "FN": 2597,
+     "precision": 0.2535,
+     "recall": 0.1838
+    }
+   }
+  },
+  "binalar_2463": {
+   "n_pred": 2308,
+   "n_ref": 2463,
+   "grid": {
+    "cell": 1.0,
+    "origin": [
+     678027.85,
+     4527132.191
+    ],
+    "size": [
+     2233,
+     3616
+    ]
+   },
+   "pixel": {
+    "TP": 265452,
+    "FP": 177386,
+    "FN": 71788,
+    "precision": 0.5994,
+    "recall": 0.7871,
+    "f1": 0.6806,
+    "iou": 0.5158
+   },
+   "boundary": {
+    "tol_1px": {
+     "boundary_precision": 0.53,
+     "boundary_recall": 0.6347,
+     "BF": 0.5776
+    },
+    "tol_2px": {
+     "boundary_precision": 0.6646,
+     "boundary_recall": 0.7751,
+     "BF": 0.7156
+    },
+    "tol_3px": {
+     "boundary_precision": 0.7437,
+     "boundary_recall": 0.841,
+     "BF": 0.7894
+    },
+    "tol_5px": {
+     "boundary_precision": 0.8199,
+     "boundary_recall": 0.8925,
+     "BF": 0.8546
+    }
+   },
+   "object": {
+    "iou_ge_0.5": {
+     "TP": 1396,
+     "FP": 912,
+     "FN": 1067,
+     "precision": 0.6049,
+     "recall": 0.5668,
+     "f1": 0.5852
+    },
+    "iou_ge_0.3": {
+     "TP": 1757,
+     "FP": 551,
+     "FN": 706,
+     "precision": 0.7613,
+     "recall": 0.7134,
+     "f1": 0.7365
+    },
+    "merged_predictions": 258,
+    "split_references": 82,
+    "centroid_le_2.5m": {
+     "TP": 0,
+     "FP": 2308,
+     "FN": 2463,
+     "precision": 0.0,
+     "recall": 0.0
+    }
+   }
+  }
+ }
+}

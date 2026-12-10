@@ -1,0 +1,18 @@
+date: 2026-11-29 14:51
+python: 3.13.7 (Windows-11-10.0.26300-SP0)
+torch: 2.11.0+cu128
+samgeo: 1.6.0
+geopandas: 1.1.3
+shapely: 2.1.2
+rasterio: 1.5.0
+pyogrio: 0.12.1
+fiona: 1.10.1
+numpy: 2.3.5
+cv2: 5.1.0
+buildingregulariser: 0.2.4
+scipy: 1.17.1
+huggingface_hub: 1.33.0
+cuda available: True | torch cuda: 12.8 | gpu: NVIDIA GeForce RTX 3050 Laptop GPU | vram GB: 4.3
+SamGeo3 import: OK
+HF facebook/sam3 access: OK
+pip freeze -> pip_freeze.txt

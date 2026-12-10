@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the accompanying article."
+title: "buyukada-sam3-buildings: zero-shot building outline extraction with SAM 3 from off-nadir WorldView-2 imagery"
+type: software
+license: MIT
+repository-code: "https://github.com/afigalakbarov/buyukada-sam3-buildings"
+keywords:
+  - Segment Anything Model 3
+  - zero-shot segmentation
+  - building extraction
+  - WorldView-2
+  - off-nadir imagery
+  - geometric regularization
+authors:
+  - family-names: "Alakbarov"
+    given-names: "Afig"
+    affiliation: "Institute of Marine Sciences and Management, Istanbul University"
+    orcid: "https://orcid.org/0009-0003-2663-305X"
+  - family-names: "Bayburt"
+    given-names: "Serdar"
+    # affiliation and orcid to be added
+  - family-names: "Büyükdemircioğlu"
+    given-names: "Mehmet"
+    affiliation: "3D Optical Metrology (3DOM) Unit, Bruno Kessler Foundation (FBK)"
+    orcid: "https://orcid.org/0000-0002-3618-3414"
+  - family-names: "Hofmann"
+    given-names: "Peter"
+    affiliation: "Deggendorf Institute of Technology"
+    orcid: "https://orcid.org/0000-0003-0726-8774"
+  - family-names: "Büyüksalih"
+    given-names: "Gürcan"
+    affiliation: "Institute of Marine Sciences and Management, Istanbul University"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "SURNAME"
+    given-names: "Cem"
+    # affiliation and orcid to be added
