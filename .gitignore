@@ -1,0 +1,27 @@
+# Input data that must not be published (commercial imagery, municipal data)
+*.tif
+*.tiff
+*.ovr
+*.aux.xml
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+tiles_macro/
+tiles_micro/
+
+# Large intermediate files and outputs of a local run
+*.npy
+*.npz
+*.gpkg
+!results/outlines/*.gpkg
+eval_*_objects.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+hf_token*
